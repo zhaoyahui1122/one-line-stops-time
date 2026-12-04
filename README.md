@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-one-line-that-stops-time-ba4865a9/zhaoyahui1122/one-line-stops-time/rank.svg)](https://make.fun/bounty/u-rainaaprilia-one-line-that-stops-time-ba4865a9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-one-line-that-stops-time-ba4865a9)
 [![reward](https://make.fun/badge/u-rainaaprilia-one-line-that-stops-time-ba4865a9/zhaoyahui1122/one-line-stops-time/reward.svg)](https://make.fun/bounty/u-rainaaprilia-one-line-that-stops-time-ba4865a9?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-one-line-that-stops-time-ba4865a9)
 
-A tiny Node program that writes one short line of text to entry.txt in the output directory, entered in make.fun's One Line That Stops Time bounty.
+This little Node program drops a single short line of text into entry.txt in the output folder. It is my entry for the One Line That Stops Time bounty on make.fun, and the whole thing is just the one file below.
 
 ## Run it
 

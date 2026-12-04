@@ -1,11 +1,13 @@
-// One Line That Stops Time — make.fun entry.
-// Writes this entry's single line to entry.txt in the output directory
-// the grader provides (MAKEFUN_OUTPUT_DIR, /output in the sandbox).
+// Entry for the make.fun bounty "One Line That Stops Time".
+// The program writes a single line of text into entry.txt inside the
+// output folder named by MAKEFUN_OUTPUT_DIR ("/output" by default).
+// The file holds the line exactly as written here, with no trailing
+// newline added after it.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const line = "Stop. The person you were 5 seconds ago just became a memory.";
-
-mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), line, "utf8");
+const folder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const firstHalf = "Stop. The person you were 5 seconds ago";
+const secondHalf = "just became a memory.";
+const text = [firstHalf, secondHalf].join(" ");
+mkdirSync(folder, { recursive: true });
+writeFileSync(join(folder, "entry.txt"), text, "utf8");
